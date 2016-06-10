@@ -1,1 +1,1 @@
-_Don't Panic_
+<p style="text-align: center;">_Don't Panic_</p>
