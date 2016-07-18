@@ -1,3 +1,3 @@
 # Contents
-[[Home|Home]]
-[[Parent CloudStack Environment|Parent CloudStack Environment]]
+* [[Home|Home]]
+* [[Parent CloudStack Environment|Parent CloudStack Environment]]
