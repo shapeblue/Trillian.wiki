@@ -1,4 +1,7 @@
-**Trillian uses Ansible 2 to create environment configuration files and deploy those environments. The user can run 2 commandline statements and go from 0 to a running cloudstack environment with multiple hosts.** 
+**Trillian uses Ansible 2 to create environment configuration files and deploy those environments. The user can run 2 commandline statements and go from 0 to a running cloudstack environment with multiple hosts.**
+
+[[https://github.com/shapeblue/Trillian/blob/master/Ansible/library/trillianprocflow.png|alt=octocat]]
+
 
 
 ```bash
@@ -48,4 +51,4 @@ Optional:
 * env_id: override value to re-use a specific environment in the env database
 * env_zonetype: basic or advanced (default)
 * env_zone_systemplate: URL to system template, overrides version variable
-* build_marvin: whether or not to build a marvin vm 
+* build_marvin: whether or not to build a marvin vm
