@@ -1,6 +1,7 @@
 # Contents
 * [[Home|Home]]
 * [[Parent CloudStack Environment|Parent CloudStack Environment]]
-* [[Trillian Installation|Trillian Installation]]
-* [[Trillian Usage|Trillian Usage]]
+* [[Installation|Installation]]
+* [[Variables|Variables]]
+* [[Usage|Usage]]
 * [[ToDo|ToDo]]
