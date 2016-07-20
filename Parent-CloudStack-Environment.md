@@ -34,4 +34,5 @@ Each nested CloudStack instance created by Trillian is hosted in it's own parent
 The building of VMs naturally requires the creation of templates.  The template utilised for any given VM in the nested environments (management server, hypervisor host, etc.) can be set as a default in the Trillian plays, alternatively they can be overridden using Ansible commandline arguments.
 
 - - -
-Check the [[installation instructions|Installation]] for how to install and configured the parent CloudStack environment.
+[[Next - installation >|Installation]]
+
