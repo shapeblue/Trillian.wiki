@@ -33,10 +33,4 @@ The building of VMs naturally requires the creation of templates.  The template 
 
 ## Parent CloudStack installation steps
 
-1. Build your parent CloudStack infrastructure as per standard CloudStack installation procedures. There are no CloudStack version requirements, however the backend hypervisor has to be VMware ESXi.
-2. Configure a NFS linux server with a shared NFS root folder - this allows Trillian to simply create subfolders within this root folder for the purpose of providing primary and secondary storage to nested CloudStack instances.
-3. Create two shared networks in the parent CloudStack infrastructure:
-  * Shared management network: this must be accessible from all hosts in the parent environment, i.e. it must either be on the same VLAN and IP range as the parent CloudStack management servers and hypervisors, or L3 routable.
-  * Nested trunked network: this must be configured with VLAN 4095 to allow the nested CloudStack environments to define their own VLAN ranges and ensure these propagate between hypervisors in the parent environment. Obviously top-of-rack switches will also need to be configured to allow this traffic to pass.
-4. Build and configure your Trillian Ansible host and environments MySQL database server (can be the same).
-5. Follow the [[installation instructions|Installation]].
+Check the [[installation instructions|Installation]] for how to install and configured the parent CloudStack environment.
