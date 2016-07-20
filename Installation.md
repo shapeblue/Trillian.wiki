@@ -18,9 +18,7 @@ This guide will split the installation of Trillian into two parts:
 ### Ansible host 
 
 1. Build a CentOS7 VM attached to the parent CloudStack management network. Other OS'es can be used but CentOS makes Python 2.7 handling easier. The standard CentOS core install has all pre-requisites.
-
 2. Create your Trillian root folder.
-
 3. Install git, clone the Trillian Github repository and run the Ansible install script:
 
 ```bash
@@ -31,7 +29,25 @@ This guide will split the installation of Trillian into two parts:
 
 ## Environments DB host
 
+1. Either build another DB host or utilise the Ansible host. 
+2. Configured IPtables / firewalld to allow MySQL traffic on TCP/3306.
+3. Install MySQL or MariaDB and configure:
 
-edit ./Trillian/Ansible/group_vars/all to match PARENT configuration
+```bash
+> yum install mariadb-server -y
+> systemctl enable mariadb
+> systemctl start mariadb
+> /usr/bin/mysql_secure_installation
+```
 
+4. Copy the /Ansible/DBscript/trillianenvs.sql file from the Trillian Ansible host (alternatively clone the repo again as described above).
+5. Import the environments DB:
+
+```bash
+> mysql -u root -p < trillianenvs.sql
+```
+
+- - -
+
+Next step: 
 
