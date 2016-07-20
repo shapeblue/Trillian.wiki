@@ -6,6 +6,8 @@ Throughout the documentation we will refer to **PARENT** and **NESTED** CloudSta
 
 ## Management, public and guest networks for nested environments
 
+[[https://raw.githubusercontent.com/wiki/shapeblue/Trillian/TrillianNetworking.png]]
+
 The nested hypervisors must be attached to networks supplied by the parent CloudStack instance.
 For ease of use, the management, guest and public networks are expected to be created on a **shared** network in the parent CloudStack instance.
 
