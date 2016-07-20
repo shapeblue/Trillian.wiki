@@ -49,5 +49,6 @@ This guide will split the installation of Trillian into two parts:
 
 - - -
 
-Next step: 
+[[Next - configuration >|Configuration]]
+
 
