@@ -19,12 +19,11 @@ This guide will split the installation of Trillian into two parts:
 
 1. Build a CentOS7 VM attached to the parent CloudStack management network. Other OS'es can be used but CentOS makes Python 2.7 handling easier. The standard CentOS core install has all pre-requisites.
 
-'''
-
-    yum install git -y
-    git clone https://github.com/shapeblue/Trillian
-    sh ./Trillian/utils/install_ansible.sh
-
+```bash
+> yum install git -y
+> git clone https://github.com/shapeblue/Trillian
+> sh ./Trillian/utils/install_ansible.sh
+```
 edit ./Trillian/Ansible/group_vars/all to match PARENT configuration
 
 
