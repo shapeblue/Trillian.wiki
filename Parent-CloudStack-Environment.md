@@ -23,6 +23,10 @@ The first environment to be created would get **192.168.1.1** to **192.168.1.12*
 
 This is also done for public IP addresses and guest VLAN ranges for the nested environments. These ranges are stored in a MySQL database in the parent CloudStack environment.
 
+## Projects
+
+Each nested CloudStack instance created by Trillian is hosted in it's own parent CloudStack project. This allows for easier management of each environment as well as allowing each environment to be shared with selected parent CloudStack users.
+
 ## Templates
 
 The building of VMs naturally requires the creation of templates.  The template utilised for any given VM in the nested environments (management server, hypervisor host, etc.) can be set as a default in the Trillian plays, alternatively they can be overridden using Ansible commandline arguments.
