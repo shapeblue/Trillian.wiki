@@ -1,6 +1,6 @@
 # Trillian - automated builds of nested CloudStack environments
 
-**Trillian makes use of a 'parent' CloudStack' environment to build and host virtualized nested CloudStack environments.**
+**Trillian utilizes a 'parent' CloudStack' environment to build and host virtualized nested CloudStack environments.**
 
 The current version of Trillian leverages VMware ESXi's ability to run nested virtual hypervisors as well it's ability to run trunked VLANs.
 
